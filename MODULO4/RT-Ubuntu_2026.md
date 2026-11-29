@@ -30,6 +30,10 @@
 
 ## PARTE I. Preparación del entorno y mediciones con el kernel genérico
 
+Antes de llevar a cabo los pasos descritos a continuación, encienda su **Raspberry Pi 4** y actualice *manual o automaticamente* la **fecha y hora** del sistema operativo **Ubuntu** instalado en dicha Raspberry Pi.
+
+**ATENCIÓN:** Para ejecutar exitosamente el presente tutorial, **mantenga siempre actualizados la fecha y hora** de su dispositivo y sistema operativo. 
+
 ## 1. Registro e inicio de sesión en Ubuntu One
 
 **Ubuntu One** proporciona el servicio de identificación utilizado por diferentes servicios de la empresa **Canonical** (desarrolladora de **Ubuntu**), entre ellos **Ubuntu Pro**.
