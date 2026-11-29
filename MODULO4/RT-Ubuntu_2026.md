@@ -242,10 +242,10 @@ El resultado gráfico se almacena en:
 plot.png
 ```
 
-Visualizarlo mediante:
+Cambie el nombre de este gráfico, y guárdelo por ejemplo como **plot_generico.png**. Luego puede visualizarlo de la siguiente manera:
 
 ```bash
-xdg-open plot.png
+xdg-open plot_generico.png
 ```
 
 Si se utiliza Ubuntu Server sin entorno gráfico, se puede copiar el archivo al computador de trabajo mediante SSH/SCP y visualizarlo allí.
